@@ -38,6 +38,11 @@ wantType:
       type-icon: Route
       category-bg-light: "linear-gradient(160deg, #bbf7d0 0%, #ecfdf5 100%)"
       category-bg-dark: "linear-gradient(160deg, #166534 0%, #052e16 100%)"
+  # What it says when someone stands on it (see want-type-spec: voice).
+  voice:
+    locale: en
+    lines:
+      - I draw the way there on a map
 
   parameters:
     - name: from
